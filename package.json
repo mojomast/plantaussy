@@ -1,0 +1,1 @@
+{"name":"planta","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite","build":"tsc && vite build","test":"vitest run"},"dependencies":{},"devDependencies":{"@vitejs/plugin-legacy":"latest","typescript":"latest","vite":"latest","vitest":"latest","jsdom":"latest"}}
